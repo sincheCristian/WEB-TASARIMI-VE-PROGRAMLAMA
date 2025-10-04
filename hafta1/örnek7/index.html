@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML Listeler</title>
+  <style>
+    body {
+      font-family: Tahoma, sans-serif;
+    }
+    h1 {
+      font-size: 24px;
+      color: red;
+    }
+    h2 {
+      font-size: 20px;
+      color: blue;
+    }
+    p {
+      font-size: 14px;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+  <h1>NELER ÖĞRENDİK?</h1>
+
+  <dl>
+    <dt><h2>Sıralı listeler</h2></dt>
+    <dd>
+      <p>
+        Liste içine alınacak metinler <code>&lt;ol&gt;&lt;/ol&gt;</code> etiketleri arasına yazılır.
+        Listenin maddelerinin başına <code>&lt;li&gt;</code> etiketi getirilir. Bu etiket kapatılmaz.
+      </p>
+      <p>
+        <b>Ol etiketinin parametreleri:</b><br>
+        <ul>
+          <li><b>type:</b> Listenin rakamla mı harfle mi başlayacağını belirtir.</li>
+          <li><b>start:</b> Hangi rakam veya harfle başlayacağını belirtir.</li>
+          <li><b>compact:</b> Satır aralığını minimum yapar (günümüzde pek kullanılmaz).</li>
+        </ul>
+      </p>
+    </dd>
+
+    <dt><h2>Sırasız listeler</h2></dt>
+    <dd>
+      <p>
+        Mantık aynıdır, fakat rakam/harf yerine küçük daire veya kareler kullanılır.
+        <code>&lt;ul&gt;...&lt;/ul&gt;</code> etiketleri ile yapılır. Maddeler için yine
+        <code>&lt;li&gt;</code> kullanılır.
+      </p>
+      <p>
+        <b>type parametresi:</b>
+        <ul>
+          <li>type="circle" → içi boş daire</li>
+          <li>type="square" → içi dolu kare</li>
+          <li>type="disc" → içi dolu daire</li>
+        </ul>
+      </p>
+    </dd>
+
+    <dt><h2>Tanımlama listeleri</h2></dt>
+    <dd>
+      <p>
+        Bu listelerde madde başlarında işaret kullanılmaz, sadece her maddenin
+        <b>başlığı</b> ile <b>gövdesi</b> ayrılır. <code>&lt;dl&gt;...&lt;/dl&gt;</code> etiketleri kullanılır.  
+        <code>&lt;dt&gt;</code> başlık için, <code>&lt;dd&gt;</code> gövde için kullanılır.
+      </p>
+    </dd>
+  </dl>
+</body>
+</html>

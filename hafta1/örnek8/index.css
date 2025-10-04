@@ -1,0 +1,10 @@
+.photo{
+    text-align: center;
+    margin-top: 50px;
+
+}
+img{
+    border: 5px solid black;
+    border-radius: 10px;
+    margin-right: 150px;
+}
